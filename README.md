@@ -31,6 +31,6 @@ The separate solve-comparison report covers **177** cases with usable solver res
 
 ## References
 
-[1] R. Rossi, S. D. Prestwich, "Grammar-Aware Literate Generative Mathematical Programming with Compiler-in-the-Loop," 	arXiv:2601.17670 [cs.PL], 2026
+[1] R. Rossi, S. D. Prestwich, "[Grammar-Aware Literate Generative Mathematical Programming with Compiler-in-the-Loop](https://arxiv.org/abs/2601.17670)," 	arXiv:2601.17670 [cs.PL], 2026
 
-[2] Li, Z., Lu, H., Wei, T., Chen, Y., Liu, W., Lan, Y., Zhang, F., & Wen, Z. (2026). Constructing industrial-scale optimization modeling benchmark. Proceedings of the 43rd International Conference on Machine Learning, 306.
+[2] Li, Z., Lu, H., Wei, T., Chen, Y., Liu, W., Lan, Y., Zhang, F., & Wen, Z. (2026). [Constructing industrial-scale optimization modeling benchmark](https://openreview.net/forum?id=0Q7adIsv6p). Proceedings of the 43rd International Conference on Machine Learning, 306.
