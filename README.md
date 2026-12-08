@@ -6,7 +6,7 @@
 ![Date](https://img.shields.io/badge/Date-2026--12--08-blue.svg)
 
 We used Rhetor [1] skills in [`.github/skills/`](.github/skills/), and
-GPT-6 Luna to to generate PyOPL model (`.mod`) and data (`.dat`) 
+GPT-6 Luna to generate PyOPL model (`.mod`) and data (`.dat`) 
 files for the benchmark natural language descriptions and data from
 [MIPLIB-NL](https://github.com/optsuite/MIPLIB-NL). MIPLIB-NL is
  a benchmark of 223 instances reverse-engineered from the MIPLIB 
