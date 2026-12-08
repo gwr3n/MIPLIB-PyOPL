@@ -3,7 +3,7 @@
 Date: 2026-12-08
 Author: Roberto Rossi
 
-[![Dataset](https://img.shields.io/badge/Dataset-219_Instances-7A5AF8.svg)]
+![Dataset](https://img.shields.io/badge/Dataset-219_Instances-7A5AF8.svg)
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC_BY--SA_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
 
 We used Rhetor skills in [`.github/skills/`](.github/skills/), and
