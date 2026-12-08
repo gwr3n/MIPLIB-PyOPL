@@ -1,0 +1,7 @@
+# thor50dday
+
+The Global Eco-Sustainability Initiative is commissioning a subterranean sensor grid to monitor seismic activities across {n_cities} potential sites. Among these, {n_core_centers} locations are designated as Priority Hubs (listed in `core_cities`) which require uninterrupted data synchronization with each other. The remaining sites can serve as passive signal repeaters if necessary to bridge connections between hubs. Preliminary geological surveys have identified {n_possible_links} feasible tunneling paths between site pairs, with distances specified in `city_distances`. To ensure regulatory compliance, sites with even indices are classified as Type-A geological zones requiring specific environmental impact filings prior to groundbreaking, while odd-indexed sites are Type-B zones. Furthermore, the 20-year operational roadmap dictates that annual maintenance costs will be levied at a rate of 12.5% of the total installed infrastructure length. The engineering team is tasked with determining the layout for the initial excavation phase. Determine the minimum total length of tunneling required to physically interconnect all Priority Hubs.
+
+## Formulation notes
+
+Minimizes the length of selected undirected tunnels across 231 cities and 26565 candidate links. A root at core city 0 sends one unit of flow to each other core; non-core cities can relay flow. This is a Steiner-tree connectivity formulation; recurring maintenance and environmental filings are not part of the stated initial-excavation objective.

@@ -1,0 +1,25 @@
+nPeriods = 6;
+
+initialFleet = 60;
+
+standardAircraftCost = 2700;
+
+rentalAircraftCost = 1500;
+
+overtimeCost = 30;
+
+standardAircraftHours = 150;
+
+rentalAircraftHours = 100;
+
+maxRentalAircraft = 18;
+
+aircraftRetentionRate = 0.9;
+
+minStandardAircraft = 57;
+
+maxStandardAircraft = 75;
+
+flightHourRequirement = [ 8000, 9000, 8000, 10000, 9000, 12000 ];
+
+maxOvertime = [ 0, 0, 0, 0, 0, 0 ];

@@ -1,0 +1,13 @@
+nItems = 8;
+nOrientations = 8;
+nItemPairs = 28;
+containerLength = 11.0;
+containerWidth = 70.0;
+containerHeight = 11.0;
+orientationItem = [ 0, 1, 2, 3, 4, 5, 6, 7 ];
+orientationLength = [ 10.0, 10.0, 10.0, 10.0, 10.0, 10.0, 10.0, 10.0 ];
+orientationWidth = [ 10.0, 10.0, 10.0, 10.0, 10.0, 10.0, 10.0, 10.0 ];
+orientationHeight = [ 10.0, 10.0, 10.0, 10.0, 10.0, 10.0, 10.0, 10.0 ];
+itemProfit = [ 1000.0, 1000.0, 1000.0, 1000.0, 1000.0, 1000.0, 1000.0, 1000.0 ];
+pairFirst = [ 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 5, 5, 6 ];
+pairSecond = [ 1, 2, 3, 4, 5, 6, 7, 2, 3, 4, 5, 6, 7, 3, 4, 5, 6, 7, 4, 5, 6, 7, 5, 6, 7, 6, 7, 7 ];

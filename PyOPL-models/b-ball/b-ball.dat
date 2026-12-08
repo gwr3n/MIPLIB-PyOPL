@@ -1,0 +1,5 @@
+// Generated from benchmark/b-ball/instance.json.
+nPlayers = 11;
+jerseyMax = 99;
+nQuarters = 4;
+playersOnCourt = 5;

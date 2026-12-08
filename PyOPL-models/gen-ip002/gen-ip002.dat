@@ -1,0 +1,18 @@
+nEquipment = 4;
+nResources = 2;
+nPerformance = 2;
+unitCost = [ 10, 7, 12, 9 ];
+resourceUse = [
+  [ 2, 1 ],
+  [ 1, 2 ],
+  [ 3, 1 ],
+  [ 2, 3 ]
+];
+resourceLimit = [ 14, 14 ];
+performanceContribution = [
+  [ 3, 1 ],
+  [ 2, 4 ],
+  [ 4, 2 ],
+  [ 1, 3 ]
+];
+performanceMinimum = [ 6, 6 ];

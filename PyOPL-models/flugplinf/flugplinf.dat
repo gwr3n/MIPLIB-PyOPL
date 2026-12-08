@@ -1,0 +1,27 @@
+nMonths = 6;
+
+initialRegularPilots = 60;
+
+regularTaskCapacity = 150;
+
+regularMonthlySalary = 2700;
+
+attritionRate = 0.1;
+
+studentTaskCapacity = 100;
+
+studentMonthlySalary = 1500;
+
+maxStudentsPerMonth = 18;
+
+maxTotalPilots = 75;
+
+minTotalPilots = 57;
+
+maxOvertimePerRegularPilot = 20;
+
+overtimeCostPerTask = 30;
+
+costLimit = 1200000;
+
+regularTaskDemand = [ 8000, 9000, 8000, 10000, 9000, 12000 ];

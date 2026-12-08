@@ -1,0 +1,10 @@
+// Illustrative sample only; benchmark data/S1.csv is missing from the workspace.
+nItems = 4;
+nSets = 5;
+covers = [
+  [1, 1, 0, 0],
+  [0, 1, 1, 0],
+  [0, 0, 1, 1],
+  [1, 0, 0, 1],
+  [0, 1, 0, 1]
+];

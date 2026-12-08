@@ -1,0 +1,7 @@
+# rmatr200-p10
+
+In the context of the Regional Data Resilience Project, a distributed network consists of {n} distinct availability zones. The strategic objective is to upgrade exactly {p} of these zones to function as Master Recovery Anchors. The operational efficiency is strictly governed by the failover protocols detailed in the `chains` dataset. For every zone acting as an origin point, identified as the chain owner, there exists a strictly ordered sequence of potential recovery partners. The specific recovery latency cost is mathematically defined as the ordinal position (0-indexed) of the first active Master Recovery Anchor encountered within that origin zone's specific designated sequence. Zones with identifiers that are prime numbers are currently equipped with legacy cooling systems and are scheduled for a mandatory phase-out review process in the upcoming fiscal year. Additionally, the establishment of any Anchor incurs a substantial capital expenditure that is amortized over a standard ten-year depreciation period, distinct from the operational latency metrics. The optimization task requires identifying the specific configuration of Anchors that results in the lowest possible summation of recovery latency costs across the entire network.
+
+## Formulation notes
+
+Each zone is assigned the zero-based order of the first active anchor in its provided chain. Exactly p anchors are opened. Cooling reviews and amortized capital expenditures are omitted because they are outside the latency objective.

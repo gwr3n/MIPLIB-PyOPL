@@ -1,0 +1,14 @@
+nNodes = 3;
+nPumps = 2;
+nSegments = 3;
+baseCost = 80.0;
+maxPressure = [ 10.0, 8.0, 9.0 ];
+pumpCost = [ 20.0, 15.0 ];
+upstream = [ 1, 2, 1 ];
+downstream = [ 2, 3, 3 ];
+naturalDropLimit = [ 2.0, 1.0, 3.0 ];
+pumpBoost = [
+  [ 4.0, 0.0 ],
+  [ 0.0, 4.0 ],
+  [ 0.0, 0.0 ]
+];

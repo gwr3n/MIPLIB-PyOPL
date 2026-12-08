@@ -1,0 +1,223 @@
+# Batch solve results
+
+| model | data | solver | status | objective_value | IterCount | MIPGap | NodeCount | ObjBound | Runtime | SolCount | Status |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 30n20b8/30n20b8.mod | 30n20b8/30n20b8.dat | gurobi | OPTIMAL | 302.0 | 1967.0 | 0.0 | 1.0 | 302.0 | 0.796807050704956 | 6 | 2 |
+| 50v-10/50v-10.mod | 50v-10/50v-10.dat | gurobi | OPTIMAL | 3311.1800000000003 | 60656104.0 | 4.832114231189764e-05 | 1357745.0 | 3311.02 | 377.3899760246277 | 10 | 2 |
+| ab51-40-100/ab51-40-100.mod | ab51-40-100/ab51-40-100.dat | gurobi | OPTIMAL | 10420305975.0 | 18664.0 | 8.395324495257923e-05 | 1.0 | 10421180793.5 | 1.8717060089111328 | 10 | 2 |
+| ab67-40-100/ab67-40-100.mod | ab67-40-100/ab67-40-100.dat | gurobi | OPTIMAL | 11186253442.0 | 5183.0 | 3.838936538731725e-06 | 1.0 | 11186296385.31707 | 0.46712517738342285 | 6 | 2 |
+| ab69-40-100/ab69-40-100.mod | ab69-40-100/ab69-40-100.dat | gurobi | OPTIMAL | 11186281442.0 | 12445.0 | 0.0 | 1.0 | 11186281442.0 | 0.6974780559539795 | 5 | 2 |
+| ab71-20-100/ab71-20-100.mod | ab71-20-100/ab71-20-100.dat | gurobi | OPTIMAL | 10420305975.0 | 6273.0 | 0.0 | 1.0 | 10420305975.0 | 0.9286699295043945 | 10 | 2 |
+| ab72-40-100/ab72-40-100.mod | ab72-40-100/ab72-40-100.dat | gurobi | OPTIMAL | 11186620442.0 | 9504.0 | 0.0 | 1.0 | 11186620442.0 | 0.711906909942627 | 6 | 2 |
+| acc-tight2/acc-tight2.mod | acc-tight2/acc-tight2.dat | gurobi | OPTIMAL | 0.0 | 7801.0 | 0.0 | 1.0 | 0.0 | 0.6516180038452148 | 1 | 2 |
+| acc-tight4/acc-tight4.mod | acc-tight4/acc-tight4.dat | gurobi | OPTIMAL | 0.0 | 29522.0 | 0.0 | 1.0 | 0.0 | 2.5781800746917725 | 1 | 2 |
+| acc-tight5/acc-tight5.mod | acc-tight5/acc-tight5.dat | gurobi | OPTIMAL | 0.0 | 18284.0 | 0.0 | 1.0 | 0.0 | 1.684601068496704 | 1 | 2 |
+| air03/air03.mod | air03/air03.dat | gurobi | OPTIMAL | 340160.0 | 373.0 | 0.0 | 1.0 | 340160.0 | 0.17702198028564453 | 5 | 2 |
+| air04/air04.mod | air04/air04.dat | gurobi | OPTIMAL | 56137.0 | 26729.0 | 0.0 | 147.0 | 56137.0 | 4.135982036590576 | 10 | 2 |
+| air05/air05.mod | air05/air05.dat | gurobi | OPTIMAL | 26374.0 | 50580.0 | 0.0 | 839.0 | 26374.0 | 1.2849760055541992 | 10 | 2 |
+| app1-1/app1-1.mod | app1-1/app1-1.dat | gurobi | OPTIMAL | 3.0 | 3.0 | 0.0 | 1.0 | 3.0 | 0.0023529529571533203 | 2 | 2 |
+| assign1-5-8/assign1-5-8.mod | assign1-5-8/assign1-5-8.dat | gurobi | OPTIMAL | 211.0 | 43.0 | 0.0 | 1.0 | 211.0 | 0.0011801719665527344 | 3 | 2 |
+| b-ball/b-ball.mod | b-ball/b-ball.dat | gurobi | OPTIMAL | 1.5 | 0.0 | 0.0 | 0.0 | 1.5 | 0.004209995269775391 | 2 | 2 |
+| bab1/bab1.mod | bab1/bab1.dat | gurobi | OPTIMAL | -221188.23525000009 | 79827412.0 | 4.5348640039378677e-08 | 1431290.0 | -221188.24528058575 | 1332.9327709674835 | 10 | 2 |
+| bab2/bab2.mod | bab2/bab2.dat | gurobi | OPTIMAL | -357544.3209093805 | 1619435.0 | 9.755205996695185e-05 | 26182.0 | -357579.2000944147 | 488.3704640865326 | 10 | 2 |
+| bab5/bab5.mod | bab5/bab5.dat | gurobi | OPTIMAL | -106411.8401 | 66437.0 | 0.0 | 1.0 | -106411.84010000004 | 9.871654033660889 | 10 | 2 |
+| bab6/bab6.mod | bab6/bab6.dat | gurobi | OPTIMAL | -2257734.0919717704 | 3520171.0 | -0.0 | 10094.0 | -2257734.0919717704 | 561.7355720996857 | 10 | 2 |
+| beasleyC1/beasleyC1.mod | beasleyC1/beasleyC1.dat | gurobi | OPTIMAL | 85.0 | 1034.0 | 0.0 | 1.0 | 85.0 | 0.06238698959350586 | 10 | 2 |
+| beasleyC2/beasleyC2.mod | beasleyC2/beasleyC2.dat | gurobi | OPTIMAL | 144.0 | 2763.0 | 0.0 | 1.0 | 144.0 | 0.17921209335327148 | 10 | 2 |
+| beasleyC3/beasleyC3.mod | beasleyC3/beasleyC3.dat | gurobi | OPTIMAL | 752.72 | 6985.0 | 0.0 | 1.0 | 752.72 | 0.3348681926727295 | 10 | 2 |
+| bienst1/bienst1.mod | bienst1/bienst1.dat | gurobi | OPTIMAL | 46.75 | 621741.0 | 0.0 | 6900.0 | 46.75 | 2.4387128353118896 | 6 | 2 |
+| bienst2/bienst2.mod | bienst2/bienst2.dat | gurobi | OPTIMAL | 54.6 | 1421536.0 | 0.0 | 19383.0 | 54.6 | 8.934309005737305 | 10 | 2 |
+| bnatt400/bnatt400.mod | bnatt400/bnatt400.dat | gurobi | INFEASIBLE |  | 0.0 | inf | 0.0 | inf | 0.01633000373840332 | 0 | 3 |
+| bnatt500/bnatt500.mod | bnatt500/bnatt500.dat | gurobi | INFEASIBLE |  | 0.0 | inf | 0.0 | inf | 0.028903961181640625 | 0 | 3 |
+| bppc4-08/bppc4-08.mod | bppc4-08/bppc4-08.dat | gurobi | OPTIMAL | 53.0 | 20682569.0 | 0.0 | 118079.0 | 53.0 | 347.3383400440216 | 10 | 2 |
+| bppc6-02/bppc6-02.mod | bppc6-02/bppc6-02.dat | gurobi | OPTIMAL | 12.0 | 0.0 | 0.0 | 0.0 | 12.0 | 0.0038619041442871094 | 1 | 2 |
+| bppc6-06/bppc6-06.mod | bppc6-06/bppc6-06.dat | gurobi | OPTIMAL | 96.0 | 0.0 | 0.0 | 0.0 | 96.0 | 0.0037560462951660156 | 1 | 2 |
+| bppc8-02/bppc8-02.mod | bppc8-02/bppc8-02.dat | gurobi | OPTIMAL | 152.0 | 0.0 | 0.0 | 0.0 | 152.0 | 0.0008111000061035156 | 2 | 2 |
+| bppc8-09/bppc8-09.mod | bppc8-09/bppc8-09.dat | gurobi | OPTIMAL | 87.0 | 0.0 | 0.0 | 0.0 | 87.0 | 0.00086212158203125 | 2 | 2 |
+| chromaticindex1024-7/chromaticindex1024-7.mod | chromaticindex1024-7/chromaticindex1024-7.dat | gurobi | OPTIMAL | 4.0 | 162675.0 | 0.0 | 1.0 | 4.0 | 87.1746289730072 | 1 | 2 |
+| chromaticindex128-5/chromaticindex128-5.mod | chromaticindex128-5/chromaticindex128-5.dat | gurobi | OPTIMAL | 4.0 | 43502.0 | 0.0 | 1.0 | 4.0 | 2.55646014213562 | 1 | 2 |
+| chromaticindex256-8/chromaticindex256-8.mod | chromaticindex256-8/chromaticindex256-8.dat | gurobi | OPTIMAL | 4.0 | 68515.0 | 0.0 | 1.0 | 4.0 | 7.934700965881348 | 1 | 2 |
+| chromaticindex32-8/chromaticindex32-8.mod | chromaticindex32-8/chromaticindex32-8.dat | gurobi | OPTIMAL | 4.0 | 11995.0 | 0.0 | 1.0 | 4.0 | 0.4046139717102051 | 1 | 2 |
+| chromaticindex512-7/chromaticindex512-7.mod | chromaticindex512-7/chromaticindex512-7.dat | gurobi | OPTIMAL | 4.0 | 116896.0 | 0.0 | 1.0 | 4.0 | 30.442877054214478 | 1 | 2 |
+| comp07-2idx/comp07-2idx.mod | comp07-2idx/comp07-2idx.dat | gurobi | OPTIMAL | 6.0 | 1661623.0 | 0.0 | 1277.0 | 6.0 | 312.1157341003418 | 10 | 2 |
+| comp08-2idx/comp08-2idx.mod | comp08-2idx/comp08-2idx.dat | gurobi | OPTIMAL | 37.0 | 182169.0 | 0.0 | 445.0 | 37.0 | 15.984310150146484 | 10 | 2 |
+| comp12-2idx/comp12-2idx.mod | comp12-2idx/comp12-2idx.dat | gurobi | INTERRUPTED | 379.0 | 9709557.0 | 0.7308707124010554 | 3048.0 | 102.0 | 659.9269199371338 | 10 | 11 |
+| comp21-2idx/comp21-2idx.mod | comp21-2idx/comp21-2idx.dat | gurobi | INTERRUPTED | 116.0 | 1073719.0 | 0.5775862068965517 | 808.0 | 49.0 | 245.7486789226532 | 10 | 11 |
+| cost266-UUE/cost266-UUE.mod | cost266-UUE/cost266-UUE.dat | gurobi | INTERRUPTED | 29517017.739927962 | 235716.0 | 0.23163744929119665 | 139.0 | 22679771.039968047 | 325.36595487594604 | 6 | 11 |
+| csched007/csched007.mod | csched007/csched007.dat | gurobi | OPTIMAL | 445.0 | 765479.0 | 0.0 | 6047.0 | 445.0 | 19.28344988822937 | 9 | 2 |
+| csched008/csched008.mod | csched008/csched008.dat | gurobi | OPTIMAL | 178.0 | 2560551.0 | 0.0 | 14702.0 | 178.0 | 51.27689599990845 | 8 | 2 |
+| csched010/csched010.mod | csched010/csched010.dat | gurobi | OPTIMAL | 589.0 | 11216336.0 | 0.0 | 97317.0 | 589.0 | 210.61061096191406 | 2 | 2 |
+| cvs08r139-94/cvs08r139-94.mod | cvs08r139-94/cvs08r139-94.dat | gurobi | OPTIMAL | 116.0 | 6644338.0 | 0.0 | 33719.0 | 116.0 | 115.7876889705658 | 10 | 2 |
+| cvs16r106-72/cvs16r106-72.mod | cvs16r106-72/cvs16r106-72.dat | gurobi | OPTIMAL | 81.0 | 42085034.0 | 0.0 | 57616.0 | 81.0 | 694.4611909389496 | 10 | 2 |
+| cvs16r128-89/cvs16r128-89.mod | cvs16r128-89/cvs16r128-89.dat | gurobi | INTERRUPTED | 97.0 | 1733520729.0 | 0.041237113402061855 | 5671358.0 | 101.0 | 25835.001888036728 | 10 | 11 |
+| cvs16r70-62/cvs16r70-62.mod | cvs16r70-62/cvs16r70-62.dat | gurobi | TIME_LIMIT | 42.0 | 22787658.0 | 0.11904761904761904 | 32414.0 | 47.0 | 600.0262389183044 | 10 | 9 |
+| cvs16r89-60/cvs16r89-60.mod | cvs16r89-60/cvs16r89-60.dat | gurobi | OPTIMAL | 65.0 | 18866275.0 | 0.0 | 42501.0 | 65.0 | 293.1797409057617 | 10 | 2 |
+| decomp1/decomp1.mod | decomp1/decomp1.dat | gurobi | OPTIMAL | 120.0 | 1556.0 | 0.0 | 1.0 | 120.0 | 0.11127901077270508 | 4 | 2 |
+| decomp2/decomp2.mod | decomp2/decomp2.dat | gurobi | OPTIMAL | 160.0 | 9965.0 | 0.0 | 1.0 | 160.0 | 0.11595702171325684 | 4 | 2 |
+| drayage-100-12/drayage-100-12.mod | drayage-100-12/drayage-100-12.dat | gurobi | OPTIMAL | 94941.58910751341 | 6047.0 | 0.0 | 1.0 | 94941.58910751341 | 1.2045929431915283 | 10 | 2 |
+| drayage-100-23/drayage-100-23.mod | drayage-100-23/drayage-100-23.dat | gurobi | OPTIMAL | 103333.87407302856 | 606.0 | 0.0 | 1.0 | 103333.87407302855 | 0.05391192436218262 | 2 | 2 |
+| drayage-25-23/drayage-25-23.mod | drayage-25-23/drayage-25-23.dat | gurobi | OPTIMAL | 101282.64701843262 | 5477.0 | 0.0 | 1.0 | 101282.64701843262 | 0.38323092460632324 | 6 | 2 |
+| drayage-25-27/drayage-25-27.mod | drayage-25-27/drayage-25-27.dat | gurobi | OPTIMAL | 102183.50532531737 | 6962.0 | 0.0 | 1.0 | 102183.50532531737 | 1.1727471351623535 | 10 | 2 |
+| drayage-25-32/drayage-25-32.mod | drayage-25-32/drayage-25-32.dat | gurobi | OPTIMAL | 91395.84926605222 | 4112.0 | 1.2521444077869705e-09 | 1.0 | 91395.84915161142 | 0.7423551082611084 | 10 | 2 |
+| eil33-2/eil33-2.mod | eil33-2/eil33-2.dat | gurobi | OPTIMAL | 934.007916 | 62906.0 | 0.0 | 5220.0 | 934.007916 | 0.8024759292602539 | 10 | 2 |
+| eilA101-2/eilA101-2.mod | eilA101-2/eilA101-2.dat | gurobi | OPTIMAL | 880.9201079999999 | 584351.0 | 0.0 | 1424.0 | 880.9201079999999 | 386.0974769592285 | 10 | 2 |
+| eilC76-2/eilC76-2.mod | eilC76-2/eilC76-2.dat | gurobi | OPTIMAL | 762.514782 | 68834.0 | 0.0 | 712.0 | 762.514782 | 7.576668977737427 | 10 | 2 |
+| ej/ej.mod | ej/ej.dat | gurobi | OPTIMAL | 25508.0 | 0.0 | 0.0 | 0.0 | 25508.0 | 0.00028395652770996094 | 1 | 2 |
+| enlight11/enlight11.mod | enlight11/enlight11.dat | gurobi | INFEASIBLE |  | 0.0 | inf | 0.0 | inf | 0.0013370513916015625 | 0 | 3 |
+| enlight4/enlight4.mod | enlight4/enlight4.dat | gurobi | INFEASIBLE |  | 0.0 | inf | 0.0 | inf | 0.0008020401000976562 | 0 | 3 |
+| enlight8/enlight8.mod | enlight8/enlight8.dat | gurobi | OPTIMAL | 27.0 | 0.0 | 0.0 | 0.0 | 27.0 | 0.00045680999755859375 | 1 | 2 |
+| enlight9/enlight9.mod | enlight9/enlight9.dat | gurobi | INFEASIBLE |  | 0.0 | inf | 0.0 | inf | 0.0004260540008544922 | 0 | 3 |
+| enlight_hard/enlight_hard.mod | enlight_hard/enlight_hard.dat | gurobi | OPTIMAL | 37.0 | 0.0 | 0.0 | 0.0 | 37.0 | 0.003237009048461914 | 1 | 2 |
+| ex10/ex10.mod | ex10/ex10.dat | gurobi | TIME_LIMIT | 79.0 | 16160988.0 | 0.26582278480977906 | 4659.0 | 99.99999999997254 | 600.017914056778 | 10 | 9 |
+| ex1010-pi/ex1010-pi.mod | ex1010-pi/ex1010-pi.dat | gurobi | OPTIMAL | 2.0 | 3.0 | 0.0 | 1.0 | 2.0 | 0.0007579326629638672 | 2 | 2 |
+| ex9/ex9.mod | ex9/ex9.dat | gurobi | TIME_LIMIT | 65.0 | 15335818.0 | 0.24615384615057875 | 10733.0 | 80.99999999978762 | 1071.1406729221344 | 10 | 9 |
+| exp-1-500-5-5/exp-1-500-5-5.mod | exp-1-500-5-5/exp-1-500-5-5.dat | gurobi | OPTIMAL | 65887.0 | 31601.0 | 0.0 | 1999.0 | 65887.0 | 3.0667130947113037 | 10 | 2 |
+| f2gap201600/f2gap201600.mod | f2gap201600/f2gap201600.dat | gurobi | OPTIMAL | 76453.0 | 182.0 | 7.847958876695486e-05 | 1.0 | 76447.0 | 0.038403987884521484 | 1 | 2 |
+| f2gap401600/f2gap401600.mod | f2gap401600/f2gap401600.dat | gurobi | OPTIMAL | 82307.0 | 367.0 | 8.504744432429806e-05 | 1.0 | 82300.0 | 0.07566213607788086 | 1 | 2 |
+| f2gap40400/f2gap40400.mod | f2gap40400/f2gap40400.dat | gurobi | OPTIMAL | 20772.0 | 520.0 | 0.0 | 1.0 | 20772.0 | 0.014313936233520508 | 1 | 2 |
+| f2gap801600/f2gap801600.mod | f2gap801600/f2gap801600.dat | gurobi | OPTIMAL | 86679.0 | 1141.0 | 9.229455808211909e-05 | 1.0 | 86671.0 | 0.04180502891540527 | 1 | 2 |
+| fast0507/fast0507.mod | fast0507/fast0507.dat | gurobi | OPTIMAL | 174.0 | 610572.0 | 0.0 | 5289.0 | 174.0 | 14.189052820205688 | 10 | 2 |
+| flugpl/flugpl.mod | flugpl/flugpl.dat | gurobi | OPTIMAL | 1024800.0 | 0.0 | 0.0 | 1.0 | 1024800.0 | 0.004721164703369141 | 4 | 2 |
+| flugplinf/flugplinf.mod | flugplinf/flugplinf.dat | gurobi | OPTIMAL | 1067100.0 | 17.0 | 0.0 | 1.0 | 1067100.0 | 0.0038650035858154297 | 4 | 2 |
+| g200x740/g200x740.mod | g200x740/g200x740.dat | gurobi | OPTIMAL | 44316.0 | 344028.0 | 0.0 | 14054.0 | 44316.0 | 3.1673128604888916 | 10 | 2 |
+| gen-ip002/gen-ip002.mod | gen-ip002/gen-ip002.dat | gurobi | OPTIMAL | 19.0 | 0.0 | 0.0 | 0.0 | 19.0 | 0.0003299713134765625 | 4 | 2 |
+| gen-ip016/gen-ip016.mod | gen-ip016/gen-ip016.dat | gurobi | TIME_LIMIT | 9471.79795912 | 143134817.0 | 0.0022269076605815697 | 49925681.0 | 9492.890778554645 | 600.0078449249268 | 10 | 9 |
+| gen-ip021/gen-ip021.mod | gen-ip021/gen-ip021.dat | gurobi | OPTIMAL | 2361.4541951916 | 6346835.0 | 0.0 | 1630776.0 | 2361.4541951916 | 27.053656101226807 | 10 | 2 |
+| gen-ip036/gen-ip036.mod | gen-ip036/gen-ip036.dat | gurobi | OPTIMAL | 4606.6796098376 | 7152848.0 | 5.907097495933914e-05 | 1735792.0 | 4606.951730893478 | 31.27234697341919 | 10 | 2 |
+| gen-ip054/gen-ip054.mod | gen-ip054/gen-ip054.dat | gurobi | OPTIMAL | 6840.965641792 | 51317238.0 | 6.853666786458319e-05 | 18181867.0 | 6840.496784801935 | 256.43625807762146 | 10 | 2 |
+| glass-sc/glass-sc.mod | glass-sc/glass-sc.dat | gurobi | INFEASIBLE |  | 0.0 | inf | 0.0 | inf | 0.06740880012512207 | 0 | 3 |
+| gmu-35-40/gmu-35-40.mod | gmu-35-40/gmu-35-40.dat | gurobi | OPTIMAL | 2406555.6758 | 3443387.0 | 9.749845767015059e-05 | 521775.0 | 2406790.3112666877 | 63.974867820739746 | 10 | 2 |
+| gmu-35-50/gmu-35-50.mod | gmu-35-50/gmu-35-50.dat | gurobi | OPTIMAL | 128.0 | 3.0 | 0.0 | 1.0 | 128.0 | 0.0014290809631347656 | 2 | 2 |
+| gr4x6/gr4x6.mod | gr4x6/gr4x6.dat | gurobi | OPTIMAL | 202.35000000000002 | 61.0 | 0.0 | 1.0 | 202.35000000000002 | 0.0069370269775390625 | 7 | 2 |
+| graph20-20-1rand/graph20-20-1rand.mod | graph20-20-1rand/graph20-20-1rand.dat | gurobi | TIME_LIMIT | 9.0 | 8000043.0 | 0.5555555555555556 | 4745.0 | 14.0 | 600.0327591896057 | 7 | 9 |
+| graph20-80-1rand/graph20-80-1rand.mod | graph20-80-1rand/graph20-80-1rand.dat | gurobi | TIME_LIMIT | 6.0 | 296125.0 | 1.8333333333333333 | 1.0 | 17.0 | 600.0384149551392 | 3 | 9 |
+| graph40-20-1rand/graph40-20-1rand.mod | graph40-20-1rand/graph40-20-1rand.dat | gurobi | TIME_LIMIT | 15.0 | 93563.0 | 3.799999999999998 | 1.0 | 71.99999999999997 | 600.1109879016876 | 5 | 9 |
+| graph40-40-1rand/graph40-40-1rand.mod | graph40-40-1rand/graph40-40-1rand.dat | gurobi | TIME_LIMIT | 5.0 | 146184.0 | 11.6 | 1.0 | 63.0 | 600.071142911911 | 4 | 9 |
+| graph40-80-1rand/graph40-80-1rand.mod | graph40-80-1rand/graph40-80-1rand.dat | gurobi | TIME_LIMIT | 5.0 | 225139.0 | 10.6 | 1.0 | 58.0 | 600.0840339660645 | 3 | 9 |
+| graphdraw-gemcutter/graphdraw-gemcutter.mod | graphdraw-gemcutter/graphdraw-gemcutter.dat | gurobi | OPTIMAL | 7118.5 | 1837348.0 | 0.0 | 161963.0 | 7118.5 | 14.642930030822754 | 10 | 2 |
+| graphdraw-grafo2/graphdraw-grafo2.mod | graphdraw-grafo2/graphdraw-grafo2.dat | gurobi | TIME_LIMIT | 327779.5 | 308308.0 | 0.8889111317242854 | 1.0 | 36412.65369897957 | 600.0704798698425 | 5 | 9 |
+| graphdraw-mainerd/graphdraw-mainerd.mod | graphdraw-mainerd/graphdraw-mainerd.dat | gurobi | TIME_LIMIT | 48019.0 | 3610659.0 | 0.3454541924574075 | 2877.0 | 31430.63513238775 | 600.0293409824371 | 10 | 9 |
+| graphdraw-opmanager/graphdraw-opmanager.mod | graphdraw-opmanager/graphdraw-opmanager.dat | gurobi | TIME_LIMIT | 255764.5 | 365098.0 | 0.7784788055788517 | 1.0 | 56657.257530527786 | 600.0557751655579 | 10 | 9 |
+| gsvm2rl11/gsvm2rl11.mod | gsvm2rl11/gsvm2rl11.dat | gurobi | TIME_LIMIT | 22967.0857949696 | 7217839.0 | 0.786428320491141 | 43542.0 | 4905.119086655715 | 600.0407609939575 | 10 | 9 |
+| gsvm2rl12/gsvm2rl12.mod | gsvm2rl12/gsvm2rl12.dat | gurobi | TIME_LIMIT | 22.161037131082058 | 10644247.0 | 0.8963904713569547 | 35150.0 | 2.2960946113924376 | 600.0584180355072 | 10 | 9 |
+| gsvm2rl3/gsvm2rl3.mod | gsvm2rl3/gsvm2rl3.dat | gurobi | OPTIMAL | 0.336527533961965 | 117971105.0 | 0.0 | 17153699.0 | 0.336527533961965 | 584.9759299755096 | 10 | 2 |
+| gsvm2rl5/gsvm2rl5.mod | gsvm2rl5/gsvm2rl5.dat | gurobi | TIME_LIMIT | 5.42305335983005 | 191918391.0 | 0.5551458153771832 | 9578017.0 | 2.412467980553224 | 600.0047509670258 | 10 | 9 |
+| gsvm2rl9/gsvm2rl9.mod | gsvm2rl9/gsvm2rl9.dat | gurobi | TIME_LIMIT | 7523.857585888831 | 30468120.0 | 0.6560860122181412 | 313621.0 | 2587.559865865816 | 600.0434279441833 | 10 | 9 |
+| gt2/gt2.mod | gt2/gt2.dat | gurobi | OPTIMAL | 21166.0 | 73.0 | 0.0 | 1.0 | 21166.0 | 0.003473043441772461 | 6 | 2 |
+| h50x2450/h50x2450.mod | h50x2450/h50x2450.dat | gurobi | INFEASIBLE |  | 0.0 | inf | 0.0 | inf | 0.0005271434783935547 | 0 | 3 |
+| h80x6320d/h80x6320d.mod | h80x6320d/h80x6320d.dat | gurobi | OPTIMAL | 7018.970450999999 | 57092.0 | 0.0 | 466.0 | 7018.970450999999 | 14.001265048980713 | 10 | 2 |
+| iis-glass-cov/iis-glass-cov.mod | iis-glass-cov/iis-glass-cov.dat | gurobi | INFEASIBLE |  | 0.0 | inf | 0.0 | inf | 0.057356834411621094 | 0 | 3 |
+| iis-hc-cov/iis-hc-cov.mod | iis-hc-cov/iis-hc-cov.dat | gurobi | INFEASIBLE |  | 0.0 | inf | 0.0 | inf | 0.06473803520202637 | 0 | 3 |
+| irp/irp.mod | irp/irp.dat | gurobi | OPTIMAL | 12159.492836000001 | 1349.0 | 0.0 | 292.0 | 12159.492836000001 | 0.38282203674316406 | 10 | 2 |
+| k16x240b/k16x240b.mod | k16x240b/k16x240b.dat | gurobi | OPTIMAL | 11393.0 | 2218524.0 | 0.0 | 60381.0 | 11393.0 | 13.046387910842896 | 10 | 2 |
+| leo1/leo1.mod | leo1/leo1.dat | gurobi | OPTIMAL | 404227536.1600001 | 2119194.0 | 0.0 | 47523.0 | 404227536.1600001 | 80.75640296936035 | 10 | 2 |
+| leo2/leo2.mod | leo2/leo2.dat | gurobi | OPTIMAL | 404077441.12000006 | 3552054.0 | 0.0 | 79358.0 | 404077441.12000006 | 115.35639309883118 | 10 | 2 |
+| mad/mad.mod | mad/mad.dat | gurobi | OPTIMAL | 0.02680000000000006 | 71609376.0 | 0.0 | 12342600.0 | 0.02680000000000006 | 350.9669940471649 | 10 | 2 |
+| markshare1/markshare1.mod | markshare1/markshare1.dat | gurobi | OPTIMAL | 1.0 | 27680979.0 | 0.0 | 9367361.0 | 1.0 | 100.25037598609924 | 10 | 2 |
+| markshare_4_0/markshare_4_0.mod | markshare_4_0/markshare_4_0.dat | gurobi | OPTIMAL | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 7.605552673339844e-05 | 1 | 2 |
+| markshare_5_0/markshare_5_0.mod | markshare_5_0/markshare_5_0.dat | gurobi | TIME_LIMIT | 0.9998125585754453 | 182269436.0 | 0.00018747656542911876 | 85976956.0 | 0.9999999999999999 | 600.0116980075836 | 10 | 9 |
+| mas74/mas74.mod | mas74/mas74.dat | gurobi | OPTIMAL | 11801.185728999995 | 13453388.0 | 1.0000723722752938e-10 | 2427675.0 | 11801.185727819791 | 29.951869010925293 | 10 | 2 |
+| mas76/mas76.mod | mas76/mas76.dat | gurobi | OPTIMAL | 40005.054142 | 1752604.0 | 1.0000322329911114e-10 | 317107.0 | 40005.05413799937 | 4.367619037628174 | 8 | 2 |
+| mc7/mc7.mod | mc7/mc7.dat | gurobi | OPTIMAL | 3417.0 | 254589.0 | 0.0 | 4322.0 | 3417.0 | 10.44921612739563 | 10 | 2 |
+| mc8/mc8.mod | mc8/mc8.dat | gurobi | OPTIMAL | 1566.0 | 97793.0 | 0.0 | 1191.0 | 1566.0 | 2.789898157119751 | 10 | 2 |
+| mik-250-20-75-1/mik-250-20-75-1.mod | mik-250-20-75-1/mik-250-20-75-1.dat | gurobi | OPTIMAL | 49716.0 | 4659.0 | 0.0 | 182.0 | 49716.0 | 0.09462594985961914 | 10 | 2 |
+| mik-250-20-75-2/mik-250-20-75-2.mod | mik-250-20-75-2/mik-250-20-75-2.dat | gurobi | OPTIMAL | 50768.0 | 1565.0 | 7.87897888433659e-05 | 1.0 | 50772.0 | 0.08712601661682129 | 7 | 2 |
+| mik-250-20-75-3/mik-250-20-75-3.mod | mik-250-20-75-3/mik-250-20-75-3.dat | gurobi | OPTIMAL | 52242.0 | 1437.0 | 0.0 | 1.0 | 52242.00000000005 | 0.10591006278991699 | 7 | 2 |
+| mik-250-20-75-4/mik-250-20-75-4.mod | mik-250-20-75-4/mik-250-20-75-4.dat | gurobi | OPTIMAL | 52301.0 | 11798.0 | 0.0 | 695.0 | 52301.0 | 0.11235308647155762 | 7 | 2 |
+| mik-250-20-75-5/mik-250-20-75-5.mod | mik-250-20-75-5/mik-250-20-75-5.dat | gurobi | OPTIMAL | 51532.0 | 1761.0 | 0.0 | 1.0 | 51532.0 | 0.10945296287536621 | 8 | 2 |
+| neos-1425699/neos-1425699.mod | neos-1425699/neos-1425699.dat | gurobi | OPTIMAL | 3179698977.0 | 25.0 | 0.0 | 1.0 | 3179698977.0 | 0.0027189254760742188 | 7 | 2 |
+| neos-1430701/neos-1430701.mod | neos-1430701/neos-1430701.dat | gurobi | OPTIMAL | 77.0 | 99823.0 | 0.0 | 3146.0 | 77.0 | 0.5376050472259521 | 9 | 2 |
+| neos-2624317-amur/neos-2624317-amur.mod | neos-2624317-amur/neos-2624317-amur.dat | gurobi | OPTIMAL | 3.5223968 | 18871.0 | 0.0 | 640.0 | 3.5223968 | 0.17761993408203125 | 2 | 2 |
+| neos-2626858-aoos/neos-2626858-aoos.mod | neos-2626858-aoos/neos-2626858-aoos.dat | gurobi | INFEASIBLE |  | 31164.0 | inf | 2633.0 | inf | 0.42797303199768066 | 0 | 3 |
+| neos-2652786-brda/neos-2652786-brda.mod | neos-2652786-brda/neos-2652786-brda.dat | gurobi | OPTIMAL | 4.7924996 | 3551967.0 | 0.0 | 228813.0 | 4.7924996 | 15.13139009475708 | 8 | 2 |
+| neos-2656603-coxs/neos-2656603-coxs.mod | neos-2656603-coxs/neos-2656603-coxs.dat | gurobi | INFEASIBLE |  | 81320.0 | inf | 9172.0 | inf | 0.48218703269958496 | 0 | 3 |
+| neos-2657525-crna/neos-2657525-crna.mod | neos-2657525-crna/neos-2657525-crna.dat | gurobi | TIME_LIMIT | 1.810748 | 72703652.0 | 0.9375179932431253 | 3945158.0 | 0.11313916877099728 | 600.0098462104797 | 10 | 9 |
+| neos-3046601-motu/neos-3046601-motu.mod | neos-3046601-motu/neos-3046601-motu.dat | gurobi | TIME_LIMIT | 1459.0 | 48811900.0 | 0.747017410519088 | 4106482.0 | 369.1015980526507 | 600.0153329372406 | 10 | 9 |
+| neos-3046615-murg/neos-3046615-murg.mod | neos-3046615-murg/neos-3046615-murg.dat | gurobi | TIME_LIMIT | 1600.0 | 37773286.0 | 0.7862696022869794 | 2635921.0 | 341.9686363408329 | 600.0148968696594 | 10 | 9 |
+| neos-3072252-nete/neos-3072252-nete.mod | neos-3072252-nete/neos-3072252-nete.dat | gurobi | OPTIMAL | 11807698.0 | 3974810.0 | 0.0 | 240440.0 | 11807698.0 | 22.371850967407227 | 10 | 2 |
+| neos-3118745-obra/neos-3118745-obra.mod | neos-3118745-obra/neos-3118745-obra.dat | gurobi | OPTIMAL | 255.0 | 20743.0 | 0.0 | 1948.0 | 255.0 | 0.3373279571533203 | 5 | 2 |
+| neos-3610040-iskar/neos-3610040-iskar.mod | neos-3610040-iskar/neos-3610040-iskar.dat | gurobi | OPTIMAL | 37.0 | 442.0 | 0.0 | 1.0 | 37.0 | 0.023216962814331055 | 5 | 2 |
+| neos-3610173-itata/neos-3610173-itata.mod | neos-3610173-itata/neos-3610173-itata.dat | gurobi | OPTIMAL | 80.0 | 0.0 | 0.0 | 0.0 | 80.0 | 7.390975952148438e-05 | 1 | 2 |
+| neos-3611447-jijia/neos-3611447-jijia.mod | neos-3611447-jijia/neos-3611447-jijia.dat | gurobi | OPTIMAL | 106.0 | 755.0 | 0.0 | 1.0 | 106.0 | 0.04814791679382324 | 9 | 2 |
+| neos-3611689-kaihu/neos-3611689-kaihu.mod | neos-3611689-kaihu/neos-3611689-kaihu.dat | gurobi | OPTIMAL | 119.0 | 14912.0 | 0.0 | 1035.0 | 119.0 | 0.10003900527954102 | 10 | 2 |
+| neos-4333596-skien/neos-4333596-skien.mod | neos-4333596-skien/neos-4333596-skien.dat | gurobi | OPTIMAL | -14627280.0 | 7121.0 | -0.0 | 238.0 | -14627280.0 | 0.1395549774169922 | 3 | 2 |
+| neos-5140963-mincio/neos-5140963-mincio.mod | neos-5140963-mincio/neos-5140963-mincio.dat | gurobi | OPTIMAL | 14393.0 | 16369528.0 | 0.0 | 1822567.0 | 14393.0 | 129.60136699676514 | 10 | 2 |
+| neos-631517/neos-631517.mod | neos-631517/neos-631517.dat | gurobi | OPTIMAL | 11490666.666634003 | 77310.0 | 7.491378438844354e-05 | 3208.0 | 11489805.857308859 | 0.975330114364624 | 10 | 2 |
+| neos-911970/neos-911970.mod | neos-911970/neos-911970.dat | gurobi | OPTIMAL | 54.75999999999911 | 136125.0 | 0.0 | 25949.0 | 54.75999999999911 | 3.0957210063934326 | 10 | 2 |
+| neos17/neos17.mod | neos17/neos17.dat | gurobi | OPTIMAL | 0.0005487866666666666 | 438.0 |  | 0.0 | 0.0005487866666666666 | 0.006226062774658203 | 1 | 2 |
+| noswot/noswot.mod | noswot/noswot.dat | gurobi | OPTIMAL | 41.0 | 26.0 | 0.0 | 1.0 | 41.0 | 0.0023789405822753906 | 3 | 2 |
+| nw04/nw04.mod | nw04/nw04.dat | gurobi | OPTIMAL | 16862.0 | 1164.0 | 0.0 | 126.0 | 16862.0 | 0.9303839206695557 | 6 | 2 |
+| opm2-z10-s4/opm2-z10-s4.mod | opm2-z10-s4/opm2-z10-s4.dat | gurobi | TIME_LIMIT | 33139.0 | 2940070.0 | 0.037538851504269895 | 3690.0 | 34383.0 | 600.0513579845428 | 10 | 9 |
+| opm2-z12-s8/opm2-z12-s8.mod | opm2-z12-s8/opm2-z12-s8.dat | gurobi | TIME_LIMIT | 54139.0 | 624001.0 | 0.5230055967047784 | 160.0 | 82454.0 | 600.0974950790405 | 10 | 9 |
+| opm2-z8-s0/opm2-z8-s0.mod | opm2-z8-s0/opm2-z8-s0.dat | gurobi | OPTIMAL | 15775.0 | 138549.0 | 0.0 | 906.0 | 15775.0 | 29.42954182624817 | 10 | 2 |
+| p0201/p0201.mod | p0201/p0201.dat | gurobi | OPTIMAL | 7615.0 | 683.0 | 0.0 | 1.0 | 7615.0 | 0.08678793907165527 | 6 | 2 |
+| p200x1188c/p200x1188c.mod | p200x1188c/p200x1188c.dat | gurobi | OPTIMAL | 15078.0 | 2139.0 | 0.0 | 1.0 | 15078.0 | 0.09068083763122559 | 3 | 2 |
+| p500x2988/p500x2988.mod | p500x2988/p500x2988.dat | gurobi | OPTIMAL | 71836.0 | 156778.0 | 0.0 | 8618.0 | 71836.0 | 6.272679090499878 | 10 | 2 |
+| p500x2988c/p500x2988c.mod | p500x2988c/p500x2988c.dat | gurobi | OPTIMAL | 15215.0 | 216.0 | 0.0 | 1.0 | 15215.0 | 0.1043241024017334 | 9 | 2 |
+| p500x2988d/p500x2988d.mod | p500x2988d/p500x2988d.dat | gurobi | OPTIMAL | 6.0 | 936.0 | 0.0 | 1.0 | 6.0 | 0.04943108558654785 | 1 | 2 |
+| pg/pg.mod | pg/pg.dat | gurobi | OPTIMAL | 272466.51428571425 | 61.0 | 7.111150737662672e-05 | 1.0 | 272485.88979025476 | 0.015362024307250977 | 8 | 2 |
+| pigeon-08/pigeon-08.mod | pigeon-08/pigeon-08.dat | gurobi | OPTIMAL | 7000.0 | 598.0 | 0.0 | 167.0 | 7000.0 | 0.011675834655761719 | 4 | 2 |
+| pigeon-10/pigeon-10.mod | pigeon-10/pigeon-10.dat | gurobi | OPTIMAL | 9000.0 | 12913.0 | 0.0 | 6131.0 | 9000.0 | 0.10054993629455566 | 3 | 2 |
+| pigeon-13/pigeon-13.mod | pigeon-13/pigeon-13.dat | gurobi | OPTIMAL | 12000.0 | 1110.0 | 0.0 | 1.0 | 12000.0 | 0.024312973022460938 | 5 | 2 |
+| pigeon-16/pigeon-16.mod | pigeon-16/pigeon-16.dat | gurobi | OPTIMAL | 15000.0 | 1668.0 | 0.0 | 1.0 | 15000.0 | 0.06146407127380371 | 5 | 2 |
+| pigeon-20/pigeon-20.mod | pigeon-20/pigeon-20.dat | gurobi | OPTIMAL | 19000.0 | 2691.0 | 0.0 | 1.0 | 19000.0 | 0.10240697860717773 | 5 | 2 |
+| pk1/pk1.mod | pk1/pk1.dat | gurobi | OPTIMAL | 11.0 | 3158871.0 | 0.0 | 255128.0 | 11.0 | 7.806439161300659 | 10 | 2 |
+| prod1/prod1.mod | prod1/prod1.dat | gurobi | OPTIMAL | 56.0 | 483315.0 | 0.0 | 41018.0 | 56.0 | 3.7655539512634277 | 8 | 2 |
+| prod2/prod2.mod | prod2/prod2.dat | gurobi | OPTIMAL | 62.0 | 3968142.0 | 0.0 | 211483.0 | 62.0 | 73.54659605026245 | 9 | 2 |
+| proteindesign121hz512p9/proteindesign121hz512p9.mod | proteindesign121hz512p9/proteindesign121hz512p9.dat | gurobi | OPTIMAL | 1473.0 | 62827.0 | 0.0 | 1.0 | 1473.0 | 27.564499139785767 | 9 | 2 |
+| proteindesign121pgb11p9/proteindesign121pgb11p9.mod | proteindesign121pgb11p9/proteindesign121pgb11p9.dat | gurobi | OPTIMAL | 1209.0 | 34463.0 | 0.0 | 1.0 | 1209.0 | 14.102787017822266 | 5 | 2 |
+| proteindesign122trx11p8/proteindesign122trx11p8.mod | proteindesign122trx11p8/proteindesign122trx11p8.dat | gurobi | OPTIMAL | 1747.0 | 20956.0 | 0.0 | 1.0 | 1747.0 | 8.363729000091553 | 6 | 2 |
+| r50x360/r50x360.mod | r50x360/r50x360.dat | gurobi | OPTIMAL | 1653.0 | 58340.0 | 0.0 | 1092.0 | 1653.0 | 0.7465689182281494 | 10 | 2 |
+| radiationm18-12-05/radiationm18-12-05.mod | radiationm18-12-05/radiationm18-12-05.dat | gurobi | OPTIMAL | 70489.0 | 5923.0 | 0.0 | 1.0 | 70489.0 | 0.1949450969696045 | 3 | 2 |
+| radiationm40-10-02/radiationm40-10-02.mod | radiationm40-10-02/radiationm40-10-02.dat | gurobi | OPTIMAL | 240171.0 | 44610.0 | 0.0 | 1.0 | 240171.0 | 1.5377929210662842 | 1 | 2 |
+| rail507/rail507.mod | rail507/rail507.dat | gurobi | OPTIMAL | 174.0 | 112844.0 | 0.0 | 925.0 | 174.0 | 22.45397686958313 | 10 | 2 |
+| ramos3/ramos3.mod | ramos3/ramos3.dat | gurobi | INFEASIBLE |  | 3270.0 | inf | 1.0 | inf | 14.950522899627686 | 0 | 3 |
+| ran12x21/ran12x21.mod | ran12x21/ran12x21.dat | gurobi | OPTIMAL | 3664.0 | 253243.0 | 0.0 | 10043.0 | 3664.0 | 2.5770509243011475 | 10 | 2 |
+| ran13x13/ran13x13.mod | ran13x13/ran13x13.dat | gurobi | OPTIMAL | 3252.0 | 227988.0 | 0.0 | 9937.0 | 3252.0 | 1.6096398830413818 | 9 | 2 |
+| rmatr100-p10/rmatr100-p10.mod | rmatr100-p10/rmatr100-p10.dat | gurobi | OPTIMAL | 423.0 | 441399.0 | 0.0 | 3663.0 | 423.0 | 40.30021691322327 | 10 | 2 |
+| rmatr100-p5/rmatr100-p5.mod | rmatr100-p5/rmatr100-p5.dat | gurobi | OPTIMAL | 976.0 | 950776.0 | 0.0 | 3709.0 | 976.0 | 102.41312193870544 | 10 | 2 |
+| rmatr200-p10/rmatr200-p10.mod | rmatr200-p10/rmatr200-p10.dat | gurobi | TIME_LIMIT | 2077.0 | 586456.0 | 0.2325469427058257 | 488.0 | 1594.0 | 600.1826820373535 | 8 | 9 |
+| rmatr200-p20/rmatr200-p20.mod | rmatr200-p20/rmatr200-p20.dat | gurobi | TIME_LIMIT | 844.0 | 719480.0 | 0.15876777251184834 | 1772.0 | 710.0 | 600.1095840930939 | 10 | 9 |
+| rmatr200-p5/rmatr200-p5.mod | rmatr200-p5/rmatr200-p5.dat | gurobi | TIME_LIMIT | 4984.0 | 218336.0 | 0.32002407704654895 | 47.0 | 3389.0 | 600.2718110084534 | 6 | 9 |
+| sct2/sct2.mod | sct2/sct2.dat | gurobi | OPTIMAL | -215.58234159999984 | 365693.0 | 1.0657300167415801e-10 | 3500.0 | -215.5823416229751 | 7.996375799179077 | 10 | 2 |
+| sct31/sct31.mod | sct31/sct31.dat | gurobi | TIME_LIMIT | -19.880316271168255 | 16011316.0 | 0.003455320596280044 | 396366.0 | -19.949009137440584 | 600.0267379283905 | 10 | 9 |
+| sct32/sct32.mod | sct32/sct32.dat | gurobi | TIME_LIMIT | -13.914942087047677 | 12000048.0 | 0.3553772604527261 | 32129.0 | -18.85999608530102 | 600.0353150367737 | 10 | 9 |
+| seymour1/seymour1.mod | seymour1/seymour1.dat | gurobi | INFEASIBLE |  | 0.0 | inf | 0.0 | inf | 0.008556127548217773 | 0 | 3 |
+| shiftreg1-4/shiftreg1-4.mod | shiftreg1-4/shiftreg1-4.dat | gurobi | OPTIMAL | 132.66969400000002 | 284405.0 | 0.0 | 3577.0 | 132.669694 | 10.94300103187561 | 10 | 2 |
+| shiftreg2-7/shiftreg2-7.mod | shiftreg2-7/shiftreg2-7.dat | gurobi | OPTIMAL | 230.62413940494585 | 4277766.0 | 1.5078443224552647e-11 | 30466.0 | 230.6241394014684 | 158.73156094551086 | 10 | 2 |
+| shiftreg5-1/shiftreg5-1.mod | shiftreg5-1/shiftreg5-1.dat | gurobi | TIME_LIMIT | 523.3695570868351 | 1462926.0 | 0.0038450095752346823 | 1043.0 | 521.3571961284499 | 600.0757238864899 | 10 | 9 |
+| sing326/sing326.mod | sing326/sing326.dat | gurobi | TIME_LIMIT | 3520572.4921874627 | 736592.0 | 0.5865368053292216 | 772.0 | 1455627.1496898925 | 600.0441291332245 | 10 | 9 |
+| sing44/sing44.mod | sing44/sing44.dat | gurobi | TIME_LIMIT | 2189601.1746612433 | 1082367.0 | 0.4549700314043396 | 1310.0 | 1193398.2594626385 | 600.0668580532074 | 10 | 9 |
+| sorrell3/sorrell3.mod | sorrell3/sorrell3.dat | gurobi | TIME_LIMIT | 16.0 | 4071753.0 | 0.1875 | 13034.0 | 19.0 | 600.0412240028381 | 6 | 9 |
+| sorrell4/sorrell4.mod | sorrell4/sorrell4.dat | gurobi | TIME_LIMIT | 22.0 | 536776.0 | 0.5 | 1294.0 | 33.0 | 600.040384054184 | 3 | 9 |
+| sorrell7/sorrell7.mod | sorrell7/sorrell7.dat | gurobi | TIME_LIMIT | 182.0 | 2646896.0 | 0.45604395604395603 | 1788.0 | 265.0 | 600.3594229221344 | 10 | 9 |
+| sp150x300d/sp150x300d.mod | sp150x300d/sp150x300d.dat | gurobi | OPTIMAL | 69.0 | 431.0 | 0.0 | 1.0 | 69.0 | 0.030073881149291992 | 5 | 2 |
+| square23/square23.mod | square23/square23.dat | gurobi | OPTIMAL | 1.0 | 36.0 | 0.0 | 1.0 | 1.0 | 0.43002915382385254 | 3 | 2 |
+| square31/square31.mod | square31/square31.dat | gurobi | OPTIMAL | 1.0 | 10.0 | 0.0 | 1.0 | 1.0 | 3.098755121231079 | 3 | 2 |
+| square37/square37.mod | square37/square37.dat | gurobi | OPTIMAL | 1.0 | 35.0 | 0.0 | 1.0 | 1.0 | 12.278606176376343 | 3 | 2 |
+| square41/square41.mod | square41/square41.dat | gurobi | OPTIMAL | 1.0 | 46.0 | 0.0 | 1.0 | 1.0 | 21.969820022583008 | 3 | 2 |
+| square47/square47.mod | square47/square47.dat | gurobi | OPTIMAL | 1.0 | 57.0 | 0.0 | 1.0 | 1.0 | 39.90526008605957 | 3 | 2 |
+| stein15inf/stein15inf.mod | stein15inf/stein15inf.dat | gurobi | INFEASIBLE |  | 29.0 | inf | 1.0 | inf | 0.002295970916748047 | 0 | 3 |
+| stein45inf/stein45inf.mod | stein45inf/stein45inf.dat | gurobi | INFEASIBLE |  | 9901.0 | inf | 761.0 | inf | 0.13670897483825684 | 0 | 3 |
+| stein9inf/stein9inf.mod | stein9inf/stein9inf.dat | gurobi | INFEASIBLE |  | 13.0 | inf | 1.0 | inf | 0.0029048919677734375 | 0 | 3 |
+| supportcase21i/supportcase21i.mod | supportcase21i/supportcase21i.dat | gurobi | OPTIMAL | 20.0 | 0.0 | 0.0 | 0.0 | 20.0 | 0.006619930267333984 | 1 | 2 |
+| supportcase26/supportcase26.mod | supportcase26/supportcase26.dat | gurobi | OPTIMAL | 1745.1241823460214 | 2689189.0 | 0.0 | 179091.0 | 1745.1241823460214 | 31.369750022888184 | 10 | 2 |
+| supportcase33/supportcase33.mod | supportcase33/supportcase33.dat | gurobi | OPTIMAL | 345.0 | 84176.0 | 0.0 | 1.0 | 345.0 | 33.2559700012207 | 7 | 2 |
+| swath1/swath1.mod | swath1/swath1.dat | gurobi | OPTIMAL | 379.07129575 | 12179.0 | 0.0 | 1419.0 | 379.07129575 | 0.6484429836273193 | 10 | 2 |
+| swath2/swath2.mod | swath2/swath2.dat | gurobi | OPTIMAL | 385.19969295 | 29834.0 | 0.0 | 3305.0 | 385.19969295 | 1.5850720405578613 | 10 | 2 |
+| swath3/swath3.mod | swath3/swath3.dat | gurobi | OPTIMAL | 397.76134364999996 | 406683.0 | 0.0 | 37896.0 | 397.76134364999996 | 14.614370107650757 | 8 | 2 |
+| tanglegram4/tanglegram4.mod | tanglegram4/tanglegram4.dat | gurobi | OPTIMAL | 10696.0 | 12138.0 | 0.0 | 53.0 | 10696.0 | 0.5013070106506348 | 10 | 2 |
+| tanglegram6/tanglegram6.mod | tanglegram6/tanglegram6.dat | gurobi | OPTIMAL | 1224.0 | 115.0 | 0.0 | 1.0 | 1224.0 | 0.1754288673400879 | 8 | 2 |
+| thor50dday/thor50dday.mod | thor50dday/thor50dday.dat | gurobi | TIME_LIMIT | 40417.0 | 645761.0 | 0.27302867605215625 | 8722.0 | 29382.0 | 600.0456249713898 | 10 | 9 |
+| timtab1/timtab1.mod | timtab1/timtab1.dat | gurobi | OPTIMAL | 764771.99999978 | 2126926.0 | 0.0 | 57788.0 | 764771.99999978 | 16.89295506477356 | 10 | 2 |
+| traininstance2/traininstance2.mod | traininstance2/traininstance2.dat | gurobi | OPTIMAL | 71820.0 | 0.0 | 0.0 | 0.0 | 71820.0 | 0.0006079673767089844 | 1 | 2 |
+| traininstance6/traininstance6.mod | traininstance6/traininstance6.dat | gurobi | INFEASIBLE |  | 0.0 | inf | 0.0 | inf | 0.00011897087097167969 | 0 | 3 |
+| uccase10/uccase10.mod | uccase10/uccase10.dat | gurobi | TIME_LIMIT | 39157.40971483999 | 1811730.0 | 0.0002828893824863337 | 23463.0 | 39146.33249938599 | 600.1611249446869 | 10 | 9 |
+| uccase12/uccase12.mod | uccase12/uccase12.dat | gurobi | OPTIMAL | 11507.93699056003 | 18327.0 | 5.610053208039068e-05 | 1.0 | 11507.291389171713 | 2.281111001968384 | 3 | 2 |
+| uccase7/uccase7.mod | uccase7/uccase7.dat | gurobi | TIME_LIMIT | 26846.35707968037 | 1867907.0 | 0.001535169212305446 | 4768.0 | 26805.143378829085 | 600.097373008728 | 10 | 9 |
+| uccase8/uccase8.mod | uccase8/uccase8.dat | gurobi | OPTIMAL | 10444.533653059381 | 223917.0 | 8.153468014771722e-05 | 3066.0 | 10443.682061348687 | 26.512688875198364 | 10 | 2 |
+| uccase9/uccase9.mod | uccase9/uccase9.dat | gurobi | OPTIMAL | 11016.65188653909 | 1804043.0 | 8.543274148728237e-05 | 6723.0 | 11015.710703766412 | 170.92690086364746 | 10 | 2 |
+| v150d30-2hopcds/v150d30-2hopcds.mod | v150d30-2hopcds/v150d30-2hopcds.dat | gurobi | TIME_LIMIT | 41.0 | 84664279.0 | 0.14634146341463414 | 1102417.0 | 35.0 | 600.003828048706 | 10 | 9 |
+| vpphard/vpphard.mod | vpphard/vpphard.dat | gurobi | OPTIMAL | 5.0 | 259490.0 | 0.0 | 3117.0 | 5.0 | 24.712834119796753 | 10 | 2 |
+| vpphard2/vpphard2.mod | vpphard2/vpphard2.dat | gurobi | ERROR |  |  |  |  |  |  |  |  |
+| wachplan/wachplan.mod | wachplan/wachplan.dat | gurobi | OPTIMAL | 8.0 | 3577847.0 | 0.0 | 21078.0 | 8.0 | 23.510788917541504 | 1 | 2 |

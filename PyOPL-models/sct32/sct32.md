@@ -1,0 +1,19 @@
+# sct32
+
+A PCB manufacturer wants to configure an assembly line so that {num_operations} production operations can be processed with a fixed menu of {num_station_options} workstation options. For every operation, its full workload share must be allocated across the allowed workstation options so the shares add up to one. Some workstation options behave like "all-or-nothing lanes" (they can either take the full share of an operation or take none of it), while others behave like "splittable lanes" where the workload can be divided. In the data, station_type_id uses 0 for all-or-nothing lanes and 1 for splittable lanes; assignment_type_id follows the same convention.
+
+Some workstation options have fixed capacity. Others draw from a flexible capacity pool that grows with a staffing proxy (crew units). Increasing crew units increases usable capacity for those flexible stations but is discouraged by a staffing penalty weight {objective_staffing_weight}.
+
+Because the factory produces multiple board variants, the same routing plan must remain workable across {num_variants} representative variants. For each variant, the plan is evaluated at {num_checkpoints} internal checkpoints that reflect different limiting mechanisms inside the line. Each checkpoint indicator is bounded above by a physical upper limit of {checkpoint_upper_bound} (the original instance does not require these indicators to be nonnegative). Checkpoints are also weighted (by checkpoint_id) using the weights provided in a data file.
+
+Supervisors can also issue a small number of priority accelerations. Across the whole plan, at most {priority_budget} priority tokens may be used, and each token can only be applied to discrete routing choices that are marked priority_eligible in the data. Using a token removes that routed choice's burden from the second checkpoint family (the budget-style family) for the affected checkpoints.
+
+In addition to the checkpoint logic, the line also has {num_policy_checks} internal policy checks that enforce minimum/maximum aggregated requirements over selected discrete choices. These checks represent extra coverage or compliance requirements that are not expressed as per-checkpoint indicators.
+
+Two checkpoint families are enforced. Their per-(variant, checkpoint) rules are stored with an explicit inequality direction sense_id (0 means "<=", 1 means ">="). For family 1, the enforced rule is based on (total routed contribution) minus (denominator × checkpoint indicator), compared against the given rhs. For family 2, the enforced rule is based on (budget_coefficient × checkpoint indicator) plus (total routed contribution after priority relief), compared against the given rhs. Only the (operation, station) pairs listed in routing.csv are available choices; combinations not listed should be treated as unavailable.
+
+The objective balances five numeric levers from the original instance: (1) staffing penalty weight {objective_staffing_weight}, (2) a minimum-checkpoint incentive weight {objective_min_checkpoint_weight}, (3) two aggregated checkpoint incentive weights {objective_aggregate_1_weight} and {objective_aggregate_2_weight}, and (4) a discrete-routing score incentive weight {objective_discrete_routing_score_weight}. The overall cost is minimized: higher staffing increases the cost, while better checkpoint summary outcomes and higher-scored discrete routing choices reduce the cost according to these weights.
+
+## Formulation notes
+
+Uses the supplied route, station, capacity, checkpoint, priority, and policy data. Crew units are modeled as nonnegative integers. The objective uses the approved interpretation: a shared minimum over both family-specific indicator arrays and separate checkpoint-weighted indicator sums for families 1 and 2, summed across variants.

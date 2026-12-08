@@ -1,0 +1,7 @@
+# mad
+
+Assume you are a quantitative fund manager responsible for constructing an investment portfolio to track a major market index. There are N1 candidate stocks available in the market. To ensure diversification and risk control, these stocks are classified into N2 distinct industries and N3 broad sectors. You must select exactly one stock from each industry. Additionally, for each broad sector, there is a maximum limit on the number of stocks that can be selected, as shown in Table C2. To ensure portfolio quality, the selected stocks must meet aggregate fundamental score thresholds for N4 different quality metrics (e.g., liquidity, ESG score), as detailed in Table C3. Finally, the portfolio aims to minimize the Mean Absolute Deviation (MAD) of its performance against the target index across N5 economic indicators. The sensitivity of each stock to these indicators is shown in Table C4, and the target index values are shown in Table C5. Please output the minimum total absolute deviation.
+
+## Formulation notes
+
+The portfolio selects one stock per industry, respects sector caps, and minimizes the sum of absolute index deviations. C3 contains quality scores but no quality thresholds; per user direction, those constraints are omitted and this pair is incomplete pending the missing thresholds. The triplet C4 table omits all indicator values for stock 6; omitted sensitivity entries are treated as zero for this provisional pair.

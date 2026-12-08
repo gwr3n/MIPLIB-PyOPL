@@ -1,0 +1,30 @@
+// Illustrative 3-project sample only; not the incomplete 319-project benchmark.
+nProjects = 3;
+nQuarters = 6;
+nConflictGroups = 2;
+nEsgMetrics = 2;
+
+minCapitalRatio = 0.8;
+maxCapitalRatio = 1.2;
+
+projectedReturn = [
+  [0.0, 10.0, 12.0, 13.0, 14.0, 15.0],
+  [0.0, 8.0, 12.0, 15.0, 14.0, 13.0],
+  [0.0, 9.0, 10.0, 11.0, 12.0, 14.0]
+];
+
+capitalRequirement = [
+  [0.0, 5.0, 5.0, 5.0, 5.0, 5.0],
+  [0.0, 4.0, 5.0, 5.0, 4.0, 3.0],
+  [0.0, 4.0, 4.0, 4.0, 5.0, 5.0]
+];
+
+ConflictingInvestments = [
+  { <0, 1>, <1, 1> },
+  { <1, 4>, <2, 4> }
+];
+
+EsgImpacts = [
+  { <5.0, 0, 1>, <-2.0, 1, 2>, <1.0, 2, 3> },
+  { <-1.0, 0, 2>, <3.0, 1, 3>, <2.0, 2, 4> }
+];
