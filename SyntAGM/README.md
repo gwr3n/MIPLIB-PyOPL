@@ -7,7 +7,7 @@ them requires a precise mathematical model. This project explores how well
 Rhetor skills can turn those written descriptions into PyOPL models and data,
 and whether the resulting models reproduce the published benchmark results.
 
-We used [Rhetor](https://gwr3n.github.io/rhetor/) skills in [`.github/skills/`](../.github/skills/) together with GPT-6 Luna to convert natural language descriptions and reference data in the [`MIPLIB-NL/` benchmark directory](../MIPLIB-NL/) from [MIPLIB-NL](https://github.com/optsuite/MIPLIB-NL) into PyOPL [`PyOPL-models/`](../PyOPL-models/).
+We used [Rhetor](https://gwr3n.github.io/rhetor/) skills in [`.github/skills/`](../.github/skills/) together with GPT-6 Luna to convert natural language descriptions and reference data in the [`MIPLIB-NL/`](../MIPLIB-NL/) benchmark directory from [MIPLIB-NL](https://github.com/optsuite/MIPLIB-NL) into PyOPL [`PyOPL-models/`](../PyOPL-models/).
 
 ## Current findings
 
