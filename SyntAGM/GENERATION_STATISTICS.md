@@ -76,7 +76,7 @@ capacity limit are absent from the benchmark data.
 
 ## Per-instance log
 
-| Instance | Model/data pair | Gurobi compile | Recompiles | Elapsed to first successful compile (compiler runtime) | Solved | Notes |
+| Instance | Model/data pair | Compilation | Recompiles | Elapsed to first successful compile (compiler runtime) | Solved | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
 | `30n20b8` | Yes | Passed | 2 | 4m 59s | No | |
 | `50v-10` | Yes | Passed | 1 | 44s | No | |
