@@ -26,5 +26,5 @@ We used [Rhetor](https://gwr3n.github.io/rhetor/) skills in [`.github/skills/`](
 
 ## Details
 
-- [Generation and compilation ledger](../PyOPL-models/GENERATION_STATISTICS.md)
+- [Generation and compilation ledger](GENERATION_STATISTICS.md)
 - [Per-instance solve comparison](BATCH_RESULTS_REPORT.md)

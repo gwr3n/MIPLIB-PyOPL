@@ -1,6 +1,6 @@
 # Generated Instance Solve Validation
 
-Only instances marked generated and successfully compiled in [GENERATION_STATISTICS.md](../PyOPL-models/GENERATION_STATISTICS.md), with an `OPTIMAL` or `INFEASIBLE` status in `batch.json`, are listed. Infeasible results are checked against the benchmark metadata; failed or incomplete generation, interruptions, time limits, and missing batch results are omitted.
+Only instances marked generated and successfully compiled in [GENERATION_STATISTICS.md](GENERATION_STATISTICS.md), with an `OPTIMAL` or `INFEASIBLE` status in `batch.json`, are listed. Infeasible results are checked against the benchmark metadata; failed or incomplete generation, interruptions, time limits, and missing batch results are omitted.
 
 The elapsed time is copied from the generation ledger (time to first successful compile; parenthesized compiler runtimes are retained where recorded). Optimal objective values are compared with `../MIPLIB-NL/<instance>/instance.json` using relative and absolute tolerances of 1e-6. An `INFEASIBLE` result matches a benchmark reference marked `infeasible` or `impossible`; an infeasible solve against a finite benchmark optimum is reported as a feasibility mismatch. Instances whose ledger notes identify illustrative or incomplete data are shown as not comparable.
 

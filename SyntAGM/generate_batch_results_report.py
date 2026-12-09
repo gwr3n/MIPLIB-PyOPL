@@ -5,7 +5,7 @@ from pathlib import Path, PurePosixPath
 
 
 ROOT = Path(__file__).resolve().parent
-STATISTICS_PATH = ROOT.parent / "PyOPL-models" / "GENERATION_STATISTICS.md"
+STATISTICS_PATH = ROOT / "GENERATION_STATISTICS.md"
 BATCH_PATH = ROOT / "batch.json"
 REPORT_PATH = ROOT / "BATCH_RESULTS_REPORT.md"
 BENCHMARK_ROOT = ROOT.parent / "MIPLIB-NL"
@@ -190,7 +190,7 @@ def make_report():
         "# Generated Instance Solve Validation",
         "",
         "Only instances marked generated and successfully compiled in "
-        "[GENERATION_STATISTICS.md](../PyOPL-models/GENERATION_STATISTICS.md), with an "
+        "[GENERATION_STATISTICS.md](GENERATION_STATISTICS.md), with an "
         "`OPTIMAL` or `INFEASIBLE` status in `batch.json`, are listed. Infeasible "
         "results are checked against the benchmark metadata; failed or incomplete "
         "generation, interruptions, time limits, and missing batch results are "
